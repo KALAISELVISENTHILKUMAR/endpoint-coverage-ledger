@@ -1,0 +1,6 @@
+[
+ {"id":"I1","asset":"demo-api","minute":0,"category":"server","enrolled":0,"required_config":1,"active":true},
+ {"id":"I2","asset":"demo-api","minute":30,"category":"server","enrolled":0,"required_config":2,"active":true},
+ {"id":"I3","asset":"demo-laptop","minute":26,"category":"workstation","enrolled":26,"required_config":2,"active":true},
+ {"id":"I4","asset":"demo-archive","minute":0,"category":"server","enrolled":0,"required_config":1,"active":true}
+]

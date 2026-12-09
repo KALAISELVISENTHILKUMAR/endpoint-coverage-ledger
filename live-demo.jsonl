@@ -1,0 +1,10 @@
+{"feed":"inventory","record":{"id":"I1","asset":"demo-api","minute":0,"category":"server","enrolled":0,"required_config":1,"active":true}}
+{"feed":"inventory","record":{"id":"I2","asset":"demo-api","minute":30,"category":"server","enrolled":0,"required_config":2,"active":true}}
+{"feed":"inventory","record":{"id":"I3","asset":"demo-laptop","minute":26,"category":"workstation","enrolled":26,"required_config":2,"active":true}}
+{"feed":"inventory","record":{"id":"I4","asset":"demo-archive","minute":0,"category":"server","enrolled":0,"required_config":1,"active":true}}
+{"feed":"health","record":{"id":"H1","asset":"demo-api","minute":10,"config":1}}
+{"feed":"health","record":{"id":"H2","asset":"demo-api","minute":33,"config":1}}
+{"feed":"health","record":{"id":"H3","asset":"demo-unknown","minute":35,"config":1}}
+{"feed":"health","record":{"id":"H4","asset":"demo-archive","minute":10,"config":1}}
+{"feed":"health","record":{"id":"H5","asset":"demo-api","minute":50,"config":2}}
+{"feed":"tick","at":65}
