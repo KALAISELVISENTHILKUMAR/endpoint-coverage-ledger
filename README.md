@@ -2,7 +2,7 @@
 
 Join fictional inventory and agent-heartbeat feeds as of a chosen minute.
 Produce evidence-backed coverage findings, category rollout counts, and a
-fixed historical trend. Python 3.11+, offline, no package dependencies.
+fixed historical trend. Python 3.11+, no package dependencies.
 
 ```sh
 python ledger.py inventory.json health.json --at 36 --bucket 15
@@ -30,6 +30,12 @@ large feeds, model ingestion delays/clock skew, and authenticate sources.
 
 No agents are installed or contacted; the CLI never acts on a device.
 AI-assisted portfolio starter with synthetic data and local integration tests.
+
+## Hosted verification
+
+[Passing GitHub Actions run](https://github.com/KALAISELVISENTHILKUMAR/endpoint-coverage-ledger/actions/runs/49464526417): eight tests exercise both CLI entry points. The gate accepts a fresh, compliant heartbeat, blocks stale configuration or an expired heartbeat, and rejects ambiguous records without a verdict. Tests also cover a fresh update clearing a failed version check and streaming results before input closes.
+
+GitHub runs the checks on changes to trusted `main` or manual dispatch. It does not ingest endpoint data, install agents, or run an always-on monitoring service. Do not commit real endpoint telemetry to this public repository.
 
 ## Live local monitor
 
